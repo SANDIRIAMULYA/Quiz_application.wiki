@@ -22,21 +22,19 @@ A Java-based GUI Quiz Application that allows students to participate in a multi
 
 ---
 
-## 🖼️ Screenshots
+## 📷 Screenshots
 
-### 🔐 Login Screen
-![Login](assets/login.png)
+### 🔐 Login Screen  
+<img src="https://github.com/SANDIRIAMULYA/Quiz_application/blob/06160c697913837f1bfc37d09d7a8e3f090191b7/Screenshot%202025-07-04%20235055.png?raw=true" width="600"/>
 
-### 🧠 Question Page
-![Question](assets/question.png)
+### 🧠 Question Page  
+<img src="https://github.com/SANDIRIAMULYA/Quiz_application/blob/06160c697913837f1bfc37d09d7a8e3f090191b7/Screenshot%202025-07-04%20235121.png?raw=true" width="600"/>
 
-### 🏁 Score Page
-![Score](assets/score.png)
+### 🏁 Score Page  
+<img src="https://github.com/SANDIRIAMULYA/Quiz_application/blob/06160c697913837f1bfc37d09d7a8e3f090191b7/Screenshot%202025-07-04%20235140.png?raw=true" width="600"/>
 
-### 🗃️ Database View
-![Database](assets/database.png)
-
-> 📌 *Make sure the above image files are saved inside the `assets/` folder and renamed accordingly.*
+### 🗃️ Database View  
+<img src="https://github.com/SANDIRIAMULYA/Quiz_application/blob/06160c697913837f1bfc37d09d7a8e3f090191b7/Screenshot%202025-07-04%20235157.png?raw=true" width="600"/>
 
 ---
 
@@ -57,3 +55,44 @@ A Java-based GUI Quiz Application that allows students to participate in a multi
 * ├── out/ # Compiled class files
 * ├── quiz.sql # SQL script to create the database table
 * └── README.md # Project documentation
+sql
+Copy
+Edit
+
+---
+
+## 🧪 Database Setup
+
+Run the following SQL in your MySQL database to create the required table:
+
+```sql
+CREATE TABLE quiz_scores (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    roll_no VARCHAR(20),
+    score INT,
+    timestamp DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+▶️ How to Run the Project
+
+✅ Make sure Java JDK and MySQL are installed.
+
+✅ Clone or download this repository.
+
+✅ Create the table using the above SQL script.
+
+✅ Update your MySQL username, password, and DB name in src/DBConnection.java.
+
+✅ Compile the Java source files:
+
+bash
+Copy
+Edit
+javac -d out src/*.java
+
+✅ Run the application:
+
+bash
+Copy
+Edit
+java -cp out Login
